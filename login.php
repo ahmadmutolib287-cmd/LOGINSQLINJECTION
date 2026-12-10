@@ -2,7 +2,7 @@
 session_start();
 
 // ========== Koneksi Database ==========
-$host = "localhost";
+$host = getenv("DB_HOST") ?: "localhost";
 $db   = "simulasi_login";
 $user = "root";
 $pass = "";
